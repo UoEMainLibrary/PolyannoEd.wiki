@@ -1,6 +1,10 @@
-# Configuring Web Server for The PolyannoEd
+# Configuring Web Server
 
-This web application has been tested in Nginx web server with the following basic configuration
+This web application has been tested in Nginx web server with the following configurations. It is possible to run the node web application and configure it using Apache web server but it has not been tested for this application yet.
+
+## Nginx
+
+The basic configuration for Nginx is as follows
 
 ```Nginx
 server {
