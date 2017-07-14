@@ -14,8 +14,16 @@ Install the following application on your computer locally or on your server
 
 ## Clone the application
 
+To get the recent version of the web app clone the project using the following command.
+
 ```Bash
 git clone https://github.com/UoEMainLibrary/PolyannoEd.git
+```
+
+Inside the downloaded folder run this following command to install the dependencies for the project.
+
+```Bash
+npm install
 ```
 
 ## Setting the environment variables
