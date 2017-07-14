@@ -143,7 +143,7 @@ forever start server.js
 To see running application on *forever* use
 
 ```Bash
-forever start server.js
+forever listall
 ```
 
 To stop all of the running application on *forever* use
