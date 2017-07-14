@@ -40,9 +40,9 @@ TWITTER_CALLBACK_URL=http://localhost:7777/login/twitter/callback
 
 If you change any of this setting restart the application to see the effect of the changes.
 
-### NODE_ENV
+1. NODE_ENV
 
-To enable development mode for the application change the **NODE_ENV** to **development** in environment.env. This will allow for a complete error stack traces on the application when the web crash.
+    To enable development mode for the application change the **NODE_ENV** to **development** in environment.env. This will allow for a complete error stack traces on the application when the web crash.
 
 ```Bash
 NODE_ENV=development
@@ -54,31 +54,31 @@ To disable development mode for the application change the **NODE_ENV** to **pro
 NODE_ENV=production
 ```
 
-### DATABASE
+1. DATABASE
 
 This setting will point to the MongoDB. Change the address `127.0.0.1` and port `27017` according to the running mongodb process, this is the default address and port. The `PolyannoEd` is the database that the application will use to store its data.
 
-### PORT
+1. PORT
 
 Set this to any desired port that allowed in the server
 
-### SECRET and KEY
+1. SECRET and KEY
 
 This are variables to define the session for user. You can choose any word that you want.
 
-### FB_APP_ID and FB_APP_SECRET
+1. FB_APP_ID and FB_APP_SECRET
 
 This are application number that you can get from the application instance in <https://developers.facebook.com/>
 
-### FB_CALLBACK_URL
+1. FB_CALLBACK_URL
 
 Set this with the URL which the application will be hosted. **[IMPORTANT] also add this URL in the Facebook Login application**
 
-### TWITTER_CONSUMER_KEY and TWITTER_CONSUMER_SECRET
+1. TWITTER_CONSUMER_KEY and TWITTER_CONSUMER_SECRET
 
 This are application number that you can get from the application instance in <https://apps.twitter.com/>
 
-### TWITTER_CALLBACK_URL
+1. TWITTER_CALLBACK_URL
 
 Set this with the URL which the application will be hosted. **[IMPORTANT] also add this URL in the Twitter application**
 
