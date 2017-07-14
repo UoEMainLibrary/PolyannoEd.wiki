@@ -3,16 +3,16 @@
 Install the following application on your computer locally or on your server
 
 1. Node JS
-    Make sure to install at least version 7.6, check with `node -v`
+Make sure to install at least version 7.6, check with `node -v`
 1. NPM
-    Make sure to install at least version 5, check with `npm -v`
+Make sure to install at least version 5, check with `npm -v`
 1. MongoDB
 
 ## Clone the application
 
-    ```Bash
-    Git clone https://github.com/UoEMainLibrary/PolyannoEd.git
-    ```
+```Bash
+Git clone https://github.com/UoEMainLibrary/PolyannoEd.git
+```
 
 ## Setting the environment variables
 
@@ -40,11 +40,11 @@ If you change any of this setting restart the application to see the effect of t
 
 To enable development mode for the application change the **NODE_ENV** to **development** in environment.env. This will allow for a complete error stack traces on the application when the web crash.
 
-    NODE_ENV=development
+NODE_ENV=development
 
 To disable development mode for the application change the **NODE_ENV** to **production** in environment.env. This will turn off the error stack traces so that general user do not have access to the web stack traces error.
 
-    NODE_ENV=production
+NODE_ENV=production
 
 ### DATABASE
 
@@ -78,70 +78,70 @@ Set this with the URL which the application will be hosted. **[IMPORTANT] also a
 
 To run local version of MongoDB first create a folder where the database can store its data. This can be as simple as
 
-    ```bash
-    ~/MongoDB-Data
-    ```
+```bash
+~/MongoDB-Data
+```
 
 After you have a directory where you want to store the MongoDB database start the MongoDB Application using
 
-    ```Bash
-    mongod --dbpath=MongoDB-Data
-    ```
+```Bash
+mongod --dbpath=MongoDB-Data
+```
 
 Make sure that you are in the same directory as directory which you target. The `--dbpath` use a fullpath you cannot use the tilde `~` alias.
 
 If you want to run the MongoDB database application in the background, you can use this command
 
-    ```Bash
-    nohup mongod --dbpath=MongoDB-Data &
-    ```
+```Bash
+nohup mongod --dbpath=MongoDB-Data &
+```
 
 ## Populate sample archives
 
 If this is the first time the application run. You can run this command to populate the application with some sample archives and one admin user
 
-    ```Bash
-    npm run sample
-    ```
+```Bash
+npm run sample
+```
 
 If you want to run the sample again you must delete all data regarding archives and user using the following command
 
-    ```Bash
-    npm run delete-sample
-    ```
+```Bash
+npm run delete-sample
+```
 
 ## Run the application
 
 To run the web application use the following command
 
-    ```Bash
-    npm start
-    ```
+```Bash
+npm start
+```
 
 ## Run using *forever*
 
 In Production server it is a best practice to use a process manager such as *forever* <https://www.npmjs.com/package/forever>. To use this manager we need to install it in global scope.
 
-    ```Bash
-    npm install forever -g
-    ```
+```Bash
+npm install forever -g
+```
 
 After the *forever* application installed run the web app using this command
 
-    ```Bash
-    forever start server.js
-    ```
+```Bash
+forever start server.js
+```
 
 To see running application on *forever* use
 
-    ```Bash
-    forever start server.js
-    ```
+```Bash
+forever start server.js
+```
 
 To stop all of the running application on *forever* use
 
-    ```Bash
-    forever stopall
-    ```
+```Bash
+forever stopall
+```
 
 Refer to the *forever* documentation for more complete usage <https://www.npmjs.com/package/forever>.
