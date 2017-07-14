@@ -3,9 +3,11 @@
 Install the following application on your computer locally or on your server
 
 1. Node JS
-Make sure to install at least version 7.6, check with `node -v`
+   Make sure to install at least version 7.6, check with `node -v`
+
 1. NPM
-Make sure to install at least version 5, check with `npm -v`
+   Make sure to install at least version 5, check with `npm -v`
+
 1. MongoDB
 
 ## Clone the application
